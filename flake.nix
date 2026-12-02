@@ -93,6 +93,10 @@
       inputs.twist.follows = "twist";
       inputs.lsp-proxy.follows = "lsp-proxy";
     };
+
+    nvim-config = {
+      url = "github:arca0928/nvim-config";
+    };
   };
 
   outputs =
