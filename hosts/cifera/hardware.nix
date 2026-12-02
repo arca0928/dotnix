@@ -98,6 +98,6 @@ delib.host {
       };
     };
 
-    time.hardwareClockInLocalTime = true;
+    time.hardwareClockInLocalTime = false;
   };
 }
